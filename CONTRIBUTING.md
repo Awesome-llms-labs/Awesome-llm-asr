@@ -47,3 +47,7 @@ Thanks for helping keep this list accurate. This repo has strict honesty rules â
 - Entries with invented licenses, stars, or benchmark numbers.
 - Proprietary products presented as open source.
 - TTS-only tools, dead links, or projects you can't confirm exist.
+
+## Link checks
+
+PR CI checks only the links your PR adds or changes with [lychee](https://github.com/lycheeverse/lychee); those must resolve. Dead links already in the list don't block your PR: a weekly scan keeps them in a single "Dead links report" issue for maintainers.
