@@ -2,13 +2,13 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Entries](https://img.shields.io/badge/entries-82-blue)](data/asr.json)
+[![Entries](https://img.shields.io/badge/entries-83-blue)](data/asr.json)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 A curated list of **LLM-era automatic speech recognition** (speech-to-text): foundation ASR models, commercial STT APIs, audio LLMs, toolkits and runtimes, streaming, edge/on-device inference, benchmarks, training resources, diarization, and post-processing.
 
 > **Scope:** speech-to-text only. TTS-only projects are out of scope (toolkits that do both, like sherpa-onnx, are included).
-> **Honesty policy:** every entry was verified on an official source (project repo or official site) as of 2026-09-30 — 82/82 verified. Proprietary APIs and models are explicitly labeled and never presented as open source. Non-commercial licenses (CC-BY-NC-*) are flagged in the entry itself. Machine-readable data lives in [`data/asr.json`](data/asr.json).
+> **Honesty policy:** every entry was verified on an official source (project repo or official site) as of 2026-09-30 — 83/83 verified. Proprietary APIs and models are explicitly labeled and never presented as open source. Non-commercial licenses (CC-BY-NC-*) are flagged in the entry itself. Machine-readable data lives in [`data/asr.json`](data/asr.json).
 
 ## Contents
 
@@ -18,7 +18,7 @@ A curated list of **LLM-era automatic speech recognition** (speech-to-text): fou
 - [Toolkits & Runtimes](#toolkits--runtimes) — 12 entries
 - [Streaming & Real-Time ASR](#streaming--real-time-asr) — 6 entries
 - [Edge & On-Device](#edge--on-device) — 4 entries
-- [Benchmarks & Evals](#benchmarks--evals) — 12 entries
+- [Benchmarks & Evals](#benchmarks--evals) — 13 entries
 - [Training & Fine-Tuning](#training--fine-tuning) — 3 entries
 - [Diarization](#diarization) — 3 entries
 - [Post-Processing](#post-processing) — 3 entries
@@ -120,7 +120,7 @@ Offline, small-footprint transcription for phones, laptops, and embedded devices
 
 ## Benchmarks & Evals
 
-Datasets, corpora, and leaderboards used to measure ASR quality — plus the papers behind them. (12 entries)
+Datasets, corpora, and leaderboards used to measure ASR quality — plus the papers behind them. (13 entries)
 
 - [LibriSpeech](https://www.openslr.org/12) — The canonical ~960-hour read-speech benchmark of audiobook recordings; the default WER touchstone for ASR research, including LLM-era systems. Paper: arXiv 1504.04374. *(CC-BY-4.0)*
 - [FLEURS](https://huggingface.co/datasets/google/fleurs) — Google's massively multilingual speech benchmark covering 102 languages, used to evaluate the multilingual ability of speech models. Paper: arXiv 2205.12446. *(CC-BY-4.0)*
@@ -134,6 +134,7 @@ Datasets, corpora, and leaderboards used to measure ASR quality — plus the pap
 - [SUPERB](https://arxiv.org/abs/2105.01051) — The frozen-self-supervised-learning speech benchmark, probing how well upstream representations serve downstream tasks including ASR. Paper: arXiv 2105.01051. *(terms vary — see notes)*
 - [ML-SUPERB](https://arxiv.org/abs/2305.10615) — The multilingual extension of SUPERB, benchmarking self-supervised speech representations across many languages. Paper: arXiv 2305.10615. *(terms vary — see notes)*
 - [AudioBench](https://github.com/AudioLLMs/AudioBench) — A universal benchmark for audio-capable LLMs across speech, sound and music understanding — the audio-LLM-era eval standard. Paper: arXiv 2406.16020. *(terms vary — see notes)*
+- [Qwen3-ASR on Mac (M4) benchmark](https://actnow.dev/benchmarks/qwen3-asr-0-6b-vs-1-7b-mac) — Compares 0.6B and 1.7B Qwen3-ASR at 4-, 6- and 8-bit (MLX) on one 16 GB M4 Mac: error rates with 95% intervals, speed and peak memory in English, Chinese, Japanese and far-mic meetings, with transcripts and scripts to download. Published by ActNow, which ships apps that use this model. *(CC-BY-4.0)*
 
 ## Training & Fine-Tuning
 

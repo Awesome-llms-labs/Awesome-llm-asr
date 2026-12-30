@@ -876,6 +876,18 @@
     "unverified_reason": null
   },
   {
+    "name": "Qwen3-ASR on Mac (M4) benchmark",
+    "description": "Compares 0.6B and 1.7B Qwen3-ASR at 4-, 6- and 8-bit (MLX) on one 16 GB M4 Mac: error rates with 95% intervals, speed and peak memory in English, Chinese, Japanese and far-mic meetings, with transcripts and scripts to download. Published by ActNow, which ships apps that use this model.",
+    "license": "CC-BY-4.0",
+    "category": "benchmarks-evals",
+    "repo": null,
+    "homepage": "https://actnow.dev/benchmarks/qwen3-asr-0-6b-vs-1-7b-mac",
+    "official_site": "https://actnow.dev/benchmarks/qwen3-asr-0-6b-vs-1-7b-mac",
+    "stars": null,
+    "verified": true,
+    "unverified_reason": null
+  },
+  {
     "name": "Lhotse",
     "description": "The next-generation Kaldi-style speech data-preparation library: efficient, iterable corpus management for large-scale ASR training. Paper: arXiv 2110.12561.",
     "license": "Apache-2.0",
